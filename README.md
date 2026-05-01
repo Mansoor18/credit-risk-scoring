@@ -1,3 +1,6 @@
+## 🚀 Live Demo
+https://credit-risk-scoring-2u8efff6kmctzk3jxgeuys.streamlit.app/
+
 # Credit Risk Scoring Model
 
 Binary classification model to predict credit card default risk.
